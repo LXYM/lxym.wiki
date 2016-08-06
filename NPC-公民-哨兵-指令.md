@@ -302,41 +302,46 @@ REDSTONE_TORCH_ON
 
 （红石火把）	Pyromancer I
 （纵火新人）	第27届FFF大赛的入门级选手 挥舞手中的魔法长杖喷射火球（瞎bb中，下同
-
-TORCH （火把）	Pyromancer II
+TORCH 
+（火把）	Pyromancer II
 （职业纵火）	燃烧吧！ 27届FFF大赛的精英选手 喷射能引燃大地的飓火
-BLAZE_ROD
 
+BLAZE_ROD
 （烈焰棒）	Pyromancer III
 （纵火专家）	低调 低调.. 这个在27届FFF大赛上鲜为人知的人物已经掌握了霹雳の神火球  真是极其厉害的
+
 SNOW_BALL 
 （雪球）	Ice Magi
 （冰雪牧师）	第88届雪人魔法传承人 自称与寒冰为兄弟，能够在25米外投掷雪球并减缓敌人速度
+
 EGG 
 （蛋）	Bombardiers
 （炸弹人）	来自轰炸第3旅的新兵。 传说中深藏不露的一只巨大的 身着西装的鸡... 误） 大约25的射程
+
 POTION 
 （药水）	Witch Doctor
 （巫医）	连自己都不敢喝自己配出來的东西 第九届巫医传承者能够配置各种组合的药水。 无论装备的是什么药水 他投掷出的总是随机的，射程约25
+
 PAPER 
 （纸）	Stormcaller I
 （暴风学徒）	需要将魔法咒语写在卷轴上來记忆的第99届暴风召唤师传承人能够使用某科学的暴风螺栓攻击单一的敌人！
+
 BOOK 
 （书）	Stormcaller II
 （暴风召唤师）	第99届暴风召唤师传承人中的精英！可以唤起史诗般强大的闪电从天空击杀多个敌人。这闪电的伤害由天气掌控 因此和NPC的攻击力无关。
-BOOK_AND_QUILL
 
+BOOK_AND_QUILL
 （书与笔）	Stormcaller III
 （暴风掌控者）	很少有人敢直呼其名的第三强大的暴风召唤师。 他那强大的螺栓能够发出立即杀死任何生物的暴风电极，无论是否接触、无论有多少血或者有什么装备;  特别要小心！
-ENDER_PEARL
 
+ENDER_PEARL
 （末影珍珠）	Warlock I
 （初阶术士）	第667届术士传承人中的最低能者。通过灌输他们的终结魔法水晶动能的力量 将目标投抛到天空中！
-SKULL_ITEM
 
+SKULL_ITEM
 （骷髅头颅）	Warlock II
 （高阶术士）	中阶的术士，拥有能够施放爆炸凋零魔法的颅骨。
-Anything else
 
+Anything else
 （其他物品）	Brawler
 （民兵）	所有的军队都需要他们。全能人物！ 无论是栅栏、花甚至是鱼都能被他够胜任地使用。误）
